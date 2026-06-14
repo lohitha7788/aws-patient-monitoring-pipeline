@@ -17,7 +17,7 @@ Detect deteriorating patients and trigger alerts in under 10 seconds
 Replace manual threshold checks with automated clinical alerting
 	•	Flink SQL detects threshold breaches in real time
 	•	Lambda publishes SNS email/SMS alerts automatically
-	•	No manual checking needed — alerts fire within 10 seconds
+	•	No manual checking needed alerts fire within 10 seconds
 Enable historical trend analysis for clinical review boards
 	•	All raw vitals stored in S3 partitioned by ward/date/hour
 	•	Glue ETL computes rolling averages per patient
@@ -128,11 +128,10 @@ pip install boto3 paho-mqtt
 python simulator.py
 
 Results
-
-	•	Achieved alert latency under 10 seconds from event to SNS notification
-	•	Built fully automated real time pipeline with zero manual intervention
-	•	Delivered clinical dashboard monitoring 50 patients across 12 wards
-	•	Implemented audit-compliant storage meeting regulatory requirements
+Achieved alert latency under 10 seconds from event to SNS notification
+Built fully automated real time pipeline with zero manual intervention
+Delivered clinical dashboard monitoring 50 patients across 12 wards
+Implemented audit-compliant storage meeting regulatory requirements
 	
 Cost Estimate:
 Kinesis Data Streams (2 shards): ~$21.90/month
