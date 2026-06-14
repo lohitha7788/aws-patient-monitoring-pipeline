@@ -127,7 +127,7 @@ bash
 pip install boto3 paho-mqtt
 python simulator.py
 
-Results
+Results:
 Achieved alert latency under 10 seconds from event to SNS notification
 Built fully automated real time pipeline with zero manual intervention
 Delivered clinical dashboard monitoring 50 patients across 12 wards
