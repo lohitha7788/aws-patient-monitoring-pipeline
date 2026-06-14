@@ -101,7 +101,7 @@ Data Flow:
 
 Alert Thresholds:
 Heart Rate : 60-100 bpm Normal, < 50 or > 120 bpm 
-SpO2 : >= 95% , < 92% |
+SpO2 : >= 95% , < 92% 
 Systolic BP : 90-140 mmHg , < 85 or > 160 mmHg 
 Temperature : 36.5-37.5°C , < 36.0 or > 39.5°C 
 
