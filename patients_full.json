@@ -1,0 +1,50 @@
+{"patient_id": "P001", "ward_id": "W1", "admission_date": "2026-06-01", "diagnosis": "Hypertension"}
+{"patient_id": "P002", "ward_id": "W2", "admission_date": "2026-06-01", "diagnosis": "Diabetes"}
+{"patient_id": "P003", "ward_id": "W3", "admission_date": "2026-06-01", "diagnosis": "COPD"}
+{"patient_id": "P004", "ward_id": "W4", "admission_date": "2026-06-01", "diagnosis": "Heart Failure"}
+{"patient_id": "P005", "ward_id": "W5", "admission_date": "2026-06-01", "diagnosis": "Pneumonia"}
+{"patient_id": "P006", "ward_id": "W6", "admission_date": "2026-06-01", "diagnosis": "Arrhythmia"}
+{"patient_id": "P007", "ward_id": "W7", "admission_date": "2026-06-01", "diagnosis": "Sepsis"}
+{"patient_id": "P008", "ward_id": "W8", "admission_date": "2026-06-01", "diagnosis": "Asthma"}
+{"patient_id": "P009", "ward_id": "W9", "admission_date": "2026-06-01", "diagnosis": "Hypertension"}
+{"patient_id": "P010", "ward_id": "W10", "admission_date": "2026-06-01", "diagnosis": "Diabetes"}
+{"patient_id": "P011", "ward_id": "W11", "admission_date": "2026-06-01", "diagnosis": "COPD"}
+{"patient_id": "P012", "ward_id": "W12", "admission_date": "2026-06-01", "diagnosis": "Heart Failure"}
+{"patient_id": "P013", "ward_id": "W1", "admission_date": "2026-06-01", "diagnosis": "Pneumonia"}
+{"patient_id": "P014", "ward_id": "W2", "admission_date": "2026-06-01", "diagnosis": "Arrhythmia"}
+{"patient_id": "P015", "ward_id": "W3", "admission_date": "2026-06-01", "diagnosis": "Sepsis"}
+{"patient_id": "P016", "ward_id": "W4", "admission_date": "2026-06-01", "diagnosis": "Asthma"}
+{"patient_id": "P017", "ward_id": "W5", "admission_date": "2026-06-01", "diagnosis": "Hypertension"}
+{"patient_id": "P018", "ward_id": "W6", "admission_date": "2026-06-01", "diagnosis": "Diabetes"}
+{"patient_id": "P019", "ward_id": "W7", "admission_date": "2026-06-01", "diagnosis": "COPD"}
+{"patient_id": "P020", "ward_id": "W8", "admission_date": "2026-06-01", "diagnosis": "Heart Failure"}
+{"patient_id": "P021", "ward_id": "W9", "admission_date": "2026-06-01", "diagnosis": "Pneumonia"}
+{"patient_id": "P022", "ward_id": "W10", "admission_date": "2026-06-01", "diagnosis": "Arrhythmia"}
+{"patient_id": "P023", "ward_id": "W11", "admission_date": "2026-06-01", "diagnosis": "Sepsis"}
+{"patient_id": "P024", "ward_id": "W12", "admission_date": "2026-06-01", "diagnosis": "Asthma"}
+{"patient_id": "P025", "ward_id": "W1", "admission_date": "2026-06-01", "diagnosis": "Hypertension"}
+{"patient_id": "P026", "ward_id": "W2", "admission_date": "2026-06-01", "diagnosis": "Diabetes"}
+{"patient_id": "P027", "ward_id": "W3", "admission_date": "2026-06-01", "diagnosis": "COPD"}
+{"patient_id": "P028", "ward_id": "W4", "admission_date": "2026-06-01", "diagnosis": "Heart Failure"}
+{"patient_id": "P029", "ward_id": "W5", "admission_date": "2026-06-01", "diagnosis": "Pneumonia"}
+{"patient_id": "P030", "ward_id": "W6", "admission_date": "2026-06-01", "diagnosis": "Arrhythmia"}
+{"patient_id": "P031", "ward_id": "W7", "admission_date": "2026-06-01", "diagnosis": "Sepsis"}
+{"patient_id": "P032", "ward_id": "W8", "admission_date": "2026-06-01", "diagnosis": "Asthma"}
+{"patient_id": "P033", "ward_id": "W9", "admission_date": "2026-06-01", "diagnosis": "Hypertension"}
+{"patient_id": "P034", "ward_id": "W10", "admission_date": "2026-06-01", "diagnosis": "Diabetes"}
+{"patient_id": "P035", "ward_id": "W11", "admission_date": "2026-06-01", "diagnosis": "COPD"}
+{"patient_id": "P036", "ward_id": "W12", "admission_date": "2026-06-01", "diagnosis": "Heart Failure"}
+{"patient_id": "P037", "ward_id": "W1", "admission_date": "2026-06-01", "diagnosis": "Pneumonia"}
+{"patient_id": "P038", "ward_id": "W2", "admission_date": "2026-06-01", "diagnosis": "Arrhythmia"}
+{"patient_id": "P039", "ward_id": "W3", "admission_date": "2026-06-01", "diagnosis": "Sepsis"}
+{"patient_id": "P040", "ward_id": "W4", "admission_date": "2026-06-01", "diagnosis": "Asthma"}
+{"patient_id": "P041", "ward_id": "W5", "admission_date": "2026-06-01", "diagnosis": "Hypertension"}
+{"patient_id": "P042", "ward_id": "W6", "admission_date": "2026-06-01", "diagnosis": "Diabetes"}
+{"patient_id": "P043", "ward_id": "W7", "admission_date": "2026-06-01", "diagnosis": "COPD"}
+{"patient_id": "P044", "ward_id": "W8", "admission_date": "2026-06-01", "diagnosis": "Heart Failure"}
+{"patient_id": "P045", "ward_id": "W9", "admission_date": "2026-06-01", "diagnosis": "Pneumonia"}
+{"patient_id": "P046", "ward_id": "W10", "admission_date": "2026-06-01", "diagnosis": "Arrhythmia"}
+{"patient_id": "P047", "ward_id": "W11", "admission_date": "2026-06-01", "diagnosis": "Sepsis"}
+{"patient_id": "P048", "ward_id": "W12", "admission_date": "2026-06-01", "diagnosis": "Asthma"}
+{"patient_id": "P049", "ward_id": "W1", "admission_date": "2026-06-01", "diagnosis": "Hypertension"}
+{"patient_id": "P050", "ward_id": "W2", "admission_date": "2026-06-01", "diagnosis": "Diabetes"}
